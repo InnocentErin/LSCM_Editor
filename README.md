@@ -1,4 +1,4 @@
-# 歌词字幕 · 事件故事板转换器
+# 歌词字幕 -> Cytoid事件故事板转换器
 
 本地 Python / PySide6 桌面工具，支持：
 
@@ -25,6 +25,8 @@
 python -m pip install -r requirements.txt
 python main.py
 ```
+
+你也可以直接前往release下载安装包。
 
 ## 推荐操作
 

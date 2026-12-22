@@ -1,0 +1,36 @@
+{
+  "chartBackup": {
+    "format_version": 1,
+    "time_base": 480,
+    "note_list": []
+  },
+  "texts": [
+    {
+      "time": 1.0,
+      "text": "测试字幕",
+      "opacity": 0,
+      "color": "#FFFFFF",
+      "size": 24,
+      "x": 0,
+      "y": -180,
+      "states": [
+        {
+          "time": 1.5,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 2.5,
+          "opacity": 0,
+          "destroy": true,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "id": "eventText_controller",
+      "target_id": "eventText_0_0",
+      "opacity": 1
+    }
+  ]
+}

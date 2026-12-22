@@ -1,0 +1,3212 @@
+{
+  "templates": {},
+  "texts": [
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 1.29,
+      "opacity": 0,
+      "text": "<color=#FFFFFF>我们遇到什么困难 也不要怕</color>",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0000",
+      "states": [
+        {
+          "time": 1.49,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 5.069999999999999,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 5.27,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 5.42,
+      "opacity": 0,
+      "text": "微笑着面对它",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0001",
+      "states": [
+        {
+          "time": 5.62,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 7.06,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 7.26,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 7.41,
+      "opacity": 0,
+      "text": "<color=#FFFFFF>消除恐惧的最好办法就是面对恐惧～</color>",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0002",
+      "states": [
+        {
+          "time": 7.61,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 11.700000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 11.9,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 12.05,
+      "opacity": 0,
+      "text": "<color=#FFFFFF>非洲农业不发达 必须要有金坷垃</color>",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0003",
+      "states": [
+        {
+          "time": 12.25,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 14.280000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 14.48,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 14.63,
+      "opacity": 0,
+      "text": "日本资源太缺乏 必须要有金坷垃",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0004",
+      "states": [
+        {
+          "time": 14.83,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 16.990000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 17.19,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 17.34,
+      "opacity": 0,
+      "text": "金坷垃 金坷垃 金坷垃 金坷垃",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0005",
+      "states": [
+        {
+          "time": 17.54,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 19.560000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 19.76,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 19.91,
+      "opacity": 0,
+      "text": "金金金金金金金金（加油，奥利给 eieieiei！）",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0006",
+      "states": [
+        {
+          "time": 20.11,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 22.51,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 22.71,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 22.86,
+      "opacity": 0,
+      "text": "不啦啦啦啦（哈哈哈）",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0007",
+      "states": [
+        {
+          "time": 23.06,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 23.82,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 24.02,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 24.17,
+      "opacity": 0,
+      "text": "不啦啦啦啦 哈哈哈",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0008",
+      "states": [
+        {
+          "time": 24.37,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 25.09,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 25.29,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 25.44,
+      "opacity": 0,
+      "text": "不啦啦啦啦啦 哈哈",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0009",
+      "states": [
+        {
+          "time": 25.64,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 26.400000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 26.6,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 26.75,
+      "opacity": 0,
+      "text": "brbrbrbr哈哈啦啦",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0010",
+      "states": [
+        {
+          "time": 26.95,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 27.76,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 27.96,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 28.11,
+      "opacity": 0,
+      "text": "不啦啦啦啦（哈哈哈）",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0011",
+      "states": [
+        {
+          "time": 28.31,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 29.0,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 29.2,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 29.35,
+      "opacity": 0,
+      "text": "不啦啦啦啦 哈哈哈",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0012",
+      "states": [
+        {
+          "time": 29.55,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 30.27,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 30.47,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 30.62,
+      "opacity": 0,
+      "text": "不啦啦啦啦啦 哈哈（奥利给！）",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0013",
+      "states": [
+        {
+          "time": 30.82,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 31.71,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 31.91,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 32.06,
+      "opacity": 0,
+      "text": "brbrbrbr哈哈啦啦",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0014",
+      "states": [
+        {
+          "time": 32.260000000000005,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 32.87,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 33.07,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 33.22,
+      "opacity": 0,
+      "text": "辛巴巴 巴鹿 辛巴巴巴aaa巴鲁比拉",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0015",
+      "states": [
+        {
+          "time": 33.42,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 35.86,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 36.06,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 36.21,
+      "opacity": 0,
+      "text": "辛巴巴巴鹿比 拉呜 aaa 比鲁比拉",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0016",
+      "states": [
+        {
+          "time": 36.410000000000004,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 38.44,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 38.64,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 38.79,
+      "opacity": 0,
+      "text": "辛巴巴 巴鹿 辛巴巴巴aaa巴鲁比拉",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0017",
+      "states": [
+        {
+          "time": 38.99,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 41.23,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 41.43,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 41.58,
+      "opacity": 0,
+      "text": "辛巴巴巴鹿比 拉呜 aaa 比鲁比拉",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0018",
+      "states": [
+        {
+          "time": 41.78,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 43.629999999999995,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 43.83,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 43.98,
+      "opacity": 0,
+      "text": "其实我平时很厉害的你知道嘛～",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0019",
+      "states": [
+        {
+          "time": 44.18,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 46.089999999999996,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 46.29,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 46.44,
+      "opacity": 0,
+      "text": "厉不厉害你坤哥？！(最大的优点就是我太帅了)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0020",
+      "states": [
+        {
+          "time": 46.64,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 48.879999999999995,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 49.08,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 49.23,
+      "opacity": 0,
+      "text": "全民制作人们大家好",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0021",
+      "states": [
+        {
+          "time": 49.43,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 50.16,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 50.36,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 50.51,
+      "opacity": 0,
+      "text": "我是练习时长两年半的个人练习生 “你干嘛～啊啊啊啊啊啊啊”",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0022",
+      "states": [
+        {
+          "time": 50.71,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 54.5,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 54.7,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 54.85,
+      "opacity": 0,
+      "text": "我跟大家…表演一个一个…",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0023",
+      "states": [
+        {
+          "time": 55.050000000000004,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 57.55,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 57.75,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 57.9,
+      "opacity": 0,
+      "text": "我跟你们说 你们太坏了",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0024",
+      "states": [
+        {
+          "time": 58.1,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 59.01,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 59.21,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 59.36,
+      "opacity": 0,
+      "text": "每次我瘦的时候你们就说…kun你太瘦",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0025",
+      "states": [
+        {
+          "time": 59.56,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 62.11,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 62.31,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 62.46,
+      "opacity": 0,
+      "text": "期待的话请多多为我投票吧，♡～(加油，奥利给！)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0026",
+      "states": [
+        {
+          "time": 62.660000000000004,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 64.58,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 64.78,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 64.93,
+      "opacity": 0,
+      "text": "我真的特别爱你",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0027",
+      "states": [
+        {
+          "time": 65.13000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 65.75999999999999,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 65.96,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 66.12,
+      "opacity": 0,
+      "text": "为什么你会落泪",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0028",
+      "states": [
+        {
+          "time": 66.32000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 67.14,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 67.34,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 67.5,
+      "opacity": 0,
+      "text": "为什么你会落泪",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0029",
+      "states": [
+        {
+          "time": 67.7,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 68.48,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 68.68,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 68.84,
+      "opacity": 0,
+      "text": "为什么你会落泪 诶诶诶诶诶",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0030",
+      "states": [
+        {
+          "time": 69.04,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 69.84,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 70.04,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 70.2,
+      "opacity": 0,
+      "text": "我真的特别爱你",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0031",
+      "states": [
+        {
+          "time": 70.4,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 71.09,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 71.29,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 71.43,
+      "opacity": 0,
+      "text": "答应我不再流泪",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0032",
+      "states": [
+        {
+          "time": 71.63000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 72.36999999999999,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 72.57,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 72.73,
+      "opacity": 0,
+      "text": "在这世界",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0033",
+      "states": [
+        {
+          "time": 72.93,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 73.31,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 73.51,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 73.65,
+      "opacity": 0,
+      "text": "没有多少的时间",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0034",
+      "states": [
+        {
+          "time": 73.85000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 74.31,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 74.51,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 74.65,
+      "opacity": 0,
+      "text": "能让我对你思念～",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0035",
+      "states": [
+        {
+          "time": 74.85000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 75.48,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 75.68,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 75.82,
+      "opacity": 0,
+      "text": "我真的特別愛你",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0036",
+      "states": [
+        {
+          "time": 76.02,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 76.48,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 76.68,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 76.84,
+      "opacity": 0,
+      "text": "為什麼你會落淚",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0037",
+      "states": [
+        {
+          "time": 77.04,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 77.73,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 77.93,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 78.09,
+      "opacity": 0,
+      "text": "為什麼你會落淚",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0038",
+      "states": [
+        {
+          "time": 78.29,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 78.95,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 79.15,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 79.31,
+      "opacity": 0,
+      "text": "為什麼你會落淚",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0039",
+      "states": [
+        {
+          "time": 79.51,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 80.3,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 80.5,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 80.65,
+      "opacity": 0,
+      "text": "我真的特別愛你",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0040",
+      "states": [
+        {
+          "time": 80.85000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 81.67,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 81.87,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 82.03,
+      "opacity": 0,
+      "text": "答應我不再流淚",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0041",
+      "states": [
+        {
+          "time": 82.23,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 83.0,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 83.2,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 83.34,
+      "opacity": 0,
+      "text": "在這世界",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0042",
+      "states": [
+        {
+          "time": 83.54,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 83.86,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 84.06,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 84.2,
+      "opacity": 0,
+      "text": "沒有多少的時間",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0043",
+      "states": [
+        {
+          "time": 84.4,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 84.55,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 84.75,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 84.9,
+      "opacity": 0,
+      "text": "能讓我（奥利给）對你思念～",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0044",
+      "states": [
+        {
+          "time": 85.10000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 86.23,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 86.43,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 86.58,
+      "opacity": 0,
+      "text": "Aughhhhhhh～Bruh！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0045",
+      "states": [
+        {
+          "time": 86.78,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 88.98,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 89.18,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 89.33,
+      "opacity": 0,
+      "text": "screech(×11)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0046",
+      "states": [
+        {
+          "time": 89.53,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 91.73,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 91.93,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 92.09,
+      "opacity": 0,
+      "text": "screech(×10)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0047",
+      "states": [
+        {
+          "time": 92.29,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 94.3,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 94.5,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 94.65,
+      "opacity": 0,
+      "text": "screech(×12)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0048",
+      "states": [
+        {
+          "time": 94.85000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 96.94,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 97.14,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 97.29,
+      "opacity": 0,
+      "text": "你个烧饼吃糯米",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0049",
+      "states": [
+        {
+          "time": 97.49000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 98.3,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 98.5,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 98.65,
+      "opacity": 0,
+      "text": "糯米大饼人人吃",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0050",
+      "states": [
+        {
+          "time": 98.85000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 99.56,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 99.76,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 99.92,
+      "opacity": 0,
+      "text": "左吃吃那么右吃吃",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0051",
+      "states": [
+        {
+          "time": 100.12,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 100.89,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 101.09,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 101.25,
+      "opacity": 0,
+      "text": "吃得馍馍片开花",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0052",
+      "states": [
+        {
+          "time": 101.45,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 102.27,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 102.47,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 102.62,
+      "opacity": 0,
+      "text": "糯米大饼鲜又鲜",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0053",
+      "states": [
+        {
+          "time": 102.82000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 103.58,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 103.78,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 103.93,
+      "opacity": 0,
+      "text": "吃糯米那个片来盐",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0054",
+      "states": [
+        {
+          "time": 104.13000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 104.89,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 105.09,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 105.23,
+      "opacity": 0,
+      "text": "糯米大饼川油炒",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0055",
+      "states": [
+        {
+          "time": 105.43,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 106.23,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 106.43,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 106.58,
+      "opacity": 0,
+      "text": "炒馕馍那个必淋饭",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0056",
+      "states": [
+        {
+          "time": 106.78,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 107.46,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 107.66,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 107.81,
+      "opacity": 0,
+      "text": "我们的感情好像跳楼机",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0057",
+      "states": [
+        {
+          "time": 108.01,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 109.28,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 109.48,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 109.62,
+      "opacity": 0,
+      "text": "让我突然地升空又极速落地",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0058",
+      "states": [
+        {
+          "time": 109.82000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 112.06,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 112.26,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 112.42,
+      "opacity": 0,
+      "text": "你带给我一场疯狂 劫后余生难呼吸",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0059",
+      "states": [
+        {
+          "time": 112.62,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 114.71,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 114.91,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 115.06,
+      "opacity": 0,
+      "text": "那天的天气难得放晴",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0060",
+      "states": [
+        {
+          "time": 115.26,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 116.17,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 116.37,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 116.53,
+      "opacity": 0,
+      "text": "你说的话却把我困在雨季",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0061",
+      "states": [
+        {
+          "time": 116.73,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 118.5,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 118.7,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 118.86,
+      "opacity": 0,
+      "text": "其实你不是不爱了吧",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0062",
+      "states": [
+        {
+          "time": 119.06,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 119.75,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 119.95,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 120.1,
+      "opacity": 0,
+      "text": "只是有些摩擦没处理",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0063",
+      "states": [
+        {
+          "time": 120.3,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 121.05,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 121.25,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 121.4,
+      "opacity": 0,
+      "text": "怎么你闭口不语",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0064",
+      "states": [
+        {
+          "time": 121.60000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 122.64999999999999,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 122.85,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 123.01,
+      "opacity": 0,
+      "text": "是不是我正好",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0065",
+      "states": [
+        {
+          "time": 123.21000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 123.86,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 124.06,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 124.2,
+      "opacity": 0,
+      "text": "说中你的心",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0066",
+      "states": [
+        {
+          "time": 124.4,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 125.06,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 125.26,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 125.42,
+      "opacity": 0,
+      "text": "就承认还是在意吧",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0067",
+      "states": [
+        {
+          "time": 125.62,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 127.19,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 127.39,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 127.54,
+      "opacity": 0,
+      "text": "就骗骗我也可以",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0068",
+      "states": [
+        {
+          "time": 127.74000000000001,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 128.96,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 129.16,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 129.31,
+      "opacity": 0,
+      "text": "哎哟！你脸红了",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0069",
+      "states": [
+        {
+          "time": 129.51,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 131.46,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 131.66,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 131.81,
+      "opacity": 0,
+      "text": "来 让我看看(不要啦！)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0070",
+      "states": [
+        {
+          "time": 132.01,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 133.8,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 134.0,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 134.15,
+      "opacity": 0,
+      "text": "让我看看 (不要啦！)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0071",
+      "states": [
+        {
+          "time": 134.35,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 135.23000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 135.43,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 135.59,
+      "opacity": 0,
+      "text": "杰哥，你干嘛？！！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0072",
+      "states": [
+        {
+          "time": 135.79,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 137.21,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 137.41,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 137.56,
+      "opacity": 0,
+      "text": "让我看看你发育正不正常！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0073",
+      "states": [
+        {
+          "time": 137.76,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 139.91000000000003,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 140.11,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 140.25,
+      "opacity": 0,
+      "text": "杰  哥！不要啦！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0074",
+      "states": [
+        {
+          "time": 140.45,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 141.83,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 142.03,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 142.18,
+      "opacity": 0,
+      "text": "让我看看！(暴怒)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0075",
+      "states": [
+        {
+          "time": 142.38,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 142.51000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 142.71,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 142.86,
+      "opacity": 0,
+      "text": "不要！！！(砰)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0076",
+      "states": [
+        {
+          "time": 143.06,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 145.58,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 145.78,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 145.93,
+      "opacity": 0,
+      "text": "杰哥不要啦，杰哥不  要 啊(惹～)！！！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0077",
+      "states": [
+        {
+          "time": 146.13,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 150.42000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 150.62,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 150.77,
+      "opacity": 0,
+      "text": "杰哥  杰哥不要啦",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0078",
+      "states": [
+        {
+          "time": 150.97,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 153.79000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 153.99,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 154.13,
+      "opacity": 0,
+      "text": "杰哥！！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0079",
+      "states": [
+        {
+          "time": 154.32999999999998,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 155.41000000000003,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 155.61,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 155.75,
+      "opacity": 0,
+      "text": "杰哥不要",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0080",
+      "states": [
+        {
+          "time": 155.95,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 157.16000000000003,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 157.36,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 157.5,
+      "opacity": 0,
+      "text": "杰哥  不要啦！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0081",
+      "states": [
+        {
+          "time": 157.7,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 160.96,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 161.16,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 161.31,
+      "opacity": 0,
+      "text": "嘟 嘟嘟嘟 嘟嘟 嘟嘟嘟 哒哒",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0082",
+      "states": [
+        {
+          "time": 161.51,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 163.66000000000003,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 163.86,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 164.0,
+      "opacity": 0,
+      "text": "嘟 嘟嘟嘟 嘟嘟 嘟嘟嘟 哒哒",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0083",
+      "states": [
+        {
+          "time": 164.2,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 166.3,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 166.5,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 166.66,
+      "opacity": 0,
+      "text": "哒 哒哒哒 哒哒 哒 哒哒哒 哒哒哒",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0084",
+      "states": [
+        {
+          "time": 166.85999999999999,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 168.92000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 169.12,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 169.27,
+      "opacity": 0,
+      "text": "哒 哒哒哒 哒哒 哒 哒哒哒 哒哒哒",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0085",
+      "states": [
+        {
+          "time": 169.47,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 171.61,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 171.81,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 171.97,
+      "opacity": 0,
+      "text": "(一段神秘纯享电音)",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0086",
+      "states": [
+        {
+          "time": 172.17,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 177.77,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 177.97,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 193.4,
+      "opacity": 0,
+      "text": "张雪峰先生 私は覚えてるよ",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0087",
+      "states": [
+        {
+          "time": 193.6,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 198.08,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 198.28,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 198.43,
+      "opacity": 0,
+      "text": "一言一言で 私を霧の中から引きずり出した",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0088",
+      "states": [
+        {
+          "time": 198.63,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 203.61,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 203.81,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 203.97,
+      "opacity": 0,
+      "text": "张雪峰 先生 私は覚えてるよ",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0089",
+      "states": [
+        {
+          "time": 204.17,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 208.58,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 208.78,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 208.93,
+      "opacity": 0,
+      "text": "あなたは私の若い苦悩を分担した",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0090",
+      "states": [
+        {
+          "time": 209.13,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 213.01000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 213.21,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 213.36,
+      "opacity": 0,
+      "text": "妈  妈——",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0091",
+      "states": [
+        {
+          "time": 213.56,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 218.36,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 218.56,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 218.72,
+      "opacity": 0,
+      "text": "牛来！",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0092",
+      "states": [
+        {
+          "time": 218.92,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 219.92000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 220.12,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 220.28,
+      "opacity": 0,
+      "text": "孩子  妈妈要食言了 不能与你会合了",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0093",
+      "states": [
+        {
+          "time": 220.48,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 226.08,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 226.28,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 228.84,
+      "opacity": 0,
+      "text": "以后  如果你想妈妈了",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0094",
+      "states": [
+        {
+          "time": 229.04,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 232.60000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 232.8,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 232.94,
+      "opacity": 0,
+      "text": "就到这棵树下来吧",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0095",
+      "states": [
+        {
+          "time": 233.14,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 236.35000000000002,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 236.55,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    },
+    {
+      "y": -240.0,
+      "font_weight": "regular",
+      "align": "lowerCenter",
+      "x": 0,
+      "time": 236.69,
+      "opacity": 0,
+      "text": "这儿会有妈妈的影子…",
+      "order": 100,
+      "size": 24,
+      "color": "#FFFFFF",
+      "letter_spacing": 0.0,
+      "layer": 2,
+      "id": "subtitle_0096",
+      "states": [
+        {
+          "time": 236.89,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 239.49,
+          "opacity": 1,
+          "easing": "linear"
+        },
+        {
+          "time": 239.69,
+          "destroy": true,
+          "opacity": 0,
+          "easing": "linear"
+        }
+      ]
+    }
+  ],
+  "sprites": [],
+  "lines": [],
+  "videos": [],
+  "controllers": [],
+  "note_controllers": [],
+  "triggers": []
+}

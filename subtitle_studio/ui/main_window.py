@@ -33,6 +33,7 @@ from ..models.srt import SrtDocument
 from ..models.storyboard import StoryboardDocument
 from ..services.calibration import GLOBAL_SCOPE, SELECTION_SCOPE, negative_time_issues, shift_times_in_place
 from ..services.audio_timing import item_display_end, playback_intensity
+from ..services.chart_text_repair import REPLACE_MODE, build_chart_text_repair_plan
 from ..services.conversion import CHART_SOURCES, STORYBOARD_SOURCES, prepare_chart_items, prepare_storyboard_items
 from ..services.persistence import save_session
 from ..services.playback import AudioPlaybackService
@@ -45,7 +46,15 @@ from ..services.session import DocumentSession
 from ..services.validation import ValidationException, ValidationIssue, chart_conflicts, validate_items
 from .audio import AudioControls, AudioTimelineWidget
 from .batch import apply_to_rows, select_rows, selected_rows, target_rows
-from .dialogs import ChartOptionsDialog, ConflictDialog, DelayCalibrationDialog, PropertyCopyDialog, StoryboardOptionsDialog
+from .dialogs import (
+    ChartConversionErrorDialog,
+    ChartOptionsDialog,
+    ChartTextRepairPreviewDialog,
+    ConflictDialog,
+    DelayCalibrationDialog,
+    PropertyCopyDialog,
+    StoryboardOptionsDialog,
+)
 from .notifications import MessageCenter, MessageCenterDialog, ToastManager, show_message
 from .table import SubtitleTableWidget
 from .theme import SystemThemeController, fade_in, surface_colors
@@ -932,18 +941,54 @@ class MainWindow(QMainWindow):
             first_start, second_start = resolver.starts()
             self._move_start(candidates[first], first_start)
             self._move_start(candidates[second], second_start)
-        try:
-            issues = validate_items(candidates, "chart")
-            if issues:
-                raise ValidationException(issues)
-            template = parse_chart(dialog.template.path.text()) if dialog.template.path.text().strip() else None
-            document = items_to_chart(candidates, template)
-            stripped = prepare_chart_items(candidates)
-            self.session.convert("chart", document, stripped, "转换为谱面消息")
-            self.refresh_all(animate=True)
-            self.messages.log("已转换为谱面消息；仅保留起始时间、文字内容和颜色，其余信息已丢弃，文件尚未保存。", "注意")
-        except (OSError, FormatError, ValidationException, ValueError) as exc:
-            self.show_error("谱面转换失败", str(exc))
+        while True:
+            try:
+                issues = validate_items(candidates, "chart")
+                if issues:
+                    raise ValidationException(issues)
+                template = parse_chart(dialog.template.path.text()) if dialog.template.path.text().strip() else None
+                document = items_to_chart(candidates, template)
+                stripped = prepare_chart_items(candidates)
+                self.session.convert("chart", document, stripped, "转换为谱面消息")
+                self.refresh_all(animate=True)
+                self.messages.log("已转换为谱面消息；仅保留起始时间、文字内容和颜色，其余信息已丢弃，文件尚未保存。", "注意")
+                break
+            except ValidationException as exc:
+                repaired = self._confirm_chart_text_repair(candidates, str(exc))
+                if repaired is None:
+                    return
+                candidates = repaired
+            except (OSError, FormatError, ValueError) as exc:
+                self.show_error("谱面转换失败", str(exc))
+                return
+
+    def _confirm_chart_text_repair(self, candidates: list[SubtitleItem], message: str) -> list[SubtitleItem] | None:
+        """Return a user-confirmed candidate, or ``None`` on error/cancellation.
+
+        Both dialogues operate on detached candidates. The live session remains
+        untouched until the next validation pass reaches ``session.convert``.
+        """
+        replacement_plan = build_chart_text_repair_plan(candidates, REPLACE_MODE)
+        if not replacement_plan.changes:
+            self.show_error("谱面转换失败", message)
+            return None
+
+        self.messages.log(message, "错误")
+        error_dialog = ChartConversionErrorDialog(message, self)
+        if not error_dialog.exec() or error_dialog.selected_mode is None:
+            self.messages.log("谱面转换已取消，内存数据未改变。")
+            return None
+
+        plan = (
+            replacement_plan
+            if error_dialog.selected_mode == REPLACE_MODE
+            else build_chart_text_repair_plan(candidates, error_dialog.selected_mode)
+        )
+        preview = ChartTextRepairPreviewDialog(plan, self)
+        if not preview.exec():
+            self.messages.log("谱面转换已取消，内存数据未改变。")
+            return None
+        return plan.items
 
     @staticmethod
     def _move_start(item: SubtitleItem, start: float) -> None:

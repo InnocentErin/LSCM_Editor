@@ -3,14 +3,23 @@ from __future__ import annotations
 
 from typing import Callable
 
-from PySide6.QtWidgets import QDialog, QFileDialog, QFormLayout, QHBoxLayout, QVBoxLayout
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import (
+    QAbstractItemView, QDialog, QFileDialog, QFormLayout, QHBoxLayout,
+    QHeaderView, QTableWidgetItem, QVBoxLayout,
+)
 from qfluentwidgets import (
     BodyLabel, CardWidget, CheckBox, DoubleSpinBox, LineEdit, PrimaryPushButton,
-    PushButton, RadioButton, StrongBodyLabel, qconfig,
+    PushButton, RadioButton, StrongBodyLabel, TableWidget, qconfig,
 )
 
 from ..models.common import SubtitleItem
 from ..services.calibration import GLOBAL_SCOPE, SELECTION_SCOPE
+from ..services.chart_text_repair import (
+    REMOVE_MODE,
+    REPLACE_MODE,
+    ChartTextRepairPlan,
+)
 from ..services.conversion import ENDLESS_SOURCES, StoryboardOptions
 from ..services.properties import COPYABLE_FIELDS, FIELD_LABELS
 from ..services.validation import ValidationIssue
@@ -132,6 +141,121 @@ class ChartOptionsDialog(FluentDialog):
         layout.addWidget(warning)
         layout.addStretch(1)
         _add_buttons(layout, self.accept, self.reject)
+
+
+class ChartConversionErrorDialog(FluentDialog):
+    """Offer a repair strategy without changing the conversion candidate."""
+
+    def __init__(self, message: str, parent=None):
+        super().__init__("谱面转换失败", parent)
+        self.selected_mode: str | None = None
+        self.resize(660, 270)
+        self.setMinimumSize(560, 240)
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(22, 22, 22, 18)
+        layout.setSpacing(14)
+
+        details = BodyLabel(message)
+        details.setWordWrap(True)
+        details.setTextInteractionFlags(Qt.TextSelectableByMouse)
+        layout.addWidget(details)
+        note = BodyLabel("可以选择一种方式处理全部非法符号。选择后会先显示前后内容预览，确认前不会修改内存或文件。")
+        note.setWordWrap(True)
+        layout.addWidget(note)
+        layout.addStretch(1)
+
+        buttons = QHBoxLayout()
+        buttons.addStretch(1)
+        self.close_button = PushButton("关闭")
+        self.close_button.setMinimumWidth(80)
+        self.close_button.clicked.connect(self.reject)
+        self.remove_button = PushButton("一键清除所有非法符号")
+        self.remove_button.setMinimumWidth(190)
+        self.remove_button.clicked.connect(lambda: self._choose(REMOVE_MODE))
+        self.replace_button = PrimaryPushButton("一键替换为合法符号")
+        self.replace_button.setMinimumWidth(180)
+        self.replace_button.clicked.connect(lambda: self._choose(REPLACE_MODE))
+        buttons.addWidget(self.close_button)
+        buttons.addWidget(self.remove_button)
+        buttons.addWidget(self.replace_button)
+        layout.addLayout(buttons)
+
+    def _choose(self, mode: str) -> None:
+        self.selected_mode = mode
+        self.accept()
+
+
+class ChartTextRepairPreviewDialog(FluentDialog):
+    """Read-only, scrollable preview of one isolated chart repair plan."""
+
+    def __init__(self, plan: ChartTextRepairPlan, parent=None):
+        action = "替换为合法符号" if plan.mode == REPLACE_MODE else "清除所有非法符号"
+        super().__init__(f"确认{action}", parent)
+        self.plan = plan
+        self.resize(980, 560)
+        self.setMinimumSize(700, 400)
+        layout = QVBoxLayout(self)
+        layout.setContentsMargins(22, 22, 22, 18)
+        layout.setSpacing(12)
+
+        summary = BodyLabel(
+            f"即将{action}，共影响 {len(plan.changes)} 条弹幕。"
+            "请核对编号、前后内容和符号变化；取消则不做任何处理。"
+        )
+        summary.setWordWrap(True)
+        layout.addWidget(summary)
+
+        self.table = TableWidget(self)
+        self.table.setColumnCount(4)
+        self.table.setHorizontalHeaderLabels(["弹幕编号", "修复前内容", "修复后内容", "符号变化（次数）"])
+        self.table.setRowCount(len(plan.changes))
+        self.table.setEditTriggers(QAbstractItemView.NoEditTriggers)
+        self.table.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.table.setVerticalScrollMode(QAbstractItemView.ScrollPerPixel)
+        self.table.setVerticalScrollBarPolicy(Qt.ScrollBarAsNeeded)
+        self.table.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
+        self.table.setWordWrap(True)
+        self.table.verticalHeader().setVisible(False)
+        header = self.table.horizontalHeader()
+        header.setSectionResizeMode(0, QHeaderView.ResizeToContents)
+        header.setSectionResizeMode(1, QHeaderView.Stretch)
+        header.setSectionResizeMode(2, QHeaderView.Stretch)
+        header.setSectionResizeMode(3, QHeaderView.Stretch)
+
+        for table_row, change in enumerate(plan.changes):
+            symbol_text = "\n".join(
+                f"{self._symbol(symbol.source)} → {self._symbol(symbol.target)} × {symbol.count}"
+                for symbol in change.symbols
+            )
+            values = [str(change.row + 1), self._readable(change.before), self._readable(change.after), symbol_text]
+            for column, value in enumerate(values):
+                cell = QTableWidgetItem(value)
+                cell.setFlags(Qt.ItemIsEnabled | Qt.ItemIsSelectable)
+                cell.setToolTip(value)
+                cell.setTextAlignment(Qt.AlignTop | Qt.AlignLeft)
+                self.table.setItem(table_row, column, cell)
+        self.table.resizeRowsToContents()
+        layout.addWidget(self.table, 1)
+        _add_buttons(layout, self.accept, self.reject, "确认并继续转换")
+
+    @staticmethod
+    def _readable(text: str) -> str:
+        return "".join(
+            chr(0x2400 + ord(character))
+            if ord(character) < 32 and character not in "\n\t"
+            else character
+            for character in text
+        )
+
+    @staticmethod
+    def _symbol(symbol: str) -> str:
+        if not symbol:
+            return "（删除）"
+        if symbol == "\x00":
+            return "NUL (U+0000)"
+        if ord(symbol) < 32:
+            return f"U+{ord(symbol):04X}"
+        return symbol
 
 
 class DelayCalibrationDialog(FluentDialog):
